@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tim Burton Universe Fan Portal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(135deg, #1a1a2e 70%, #3a3a5a 100%);
+      color: #e0e0e0;
+      font-family: 'Special Elite', monospace;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #22223b;
+      padding: 2rem 0;
+      text-align: center;
+      border-bottom: 5px solid #9a8c98;
+      box-shadow: 0 4px 20px #0008;
+    }
+    h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+      color: #f2e9e4;
+      text-shadow: 2px 2px 8px #222;
+    }
+    nav {
+      margin: 1rem 0;
+    }
+    nav a {
+      color: #c9ada7;
+      text-decoration: none;
+      margin: 0 1.5rem;
+      font-size: 1.2rem;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: #f2e9e4;
+      text-shadow: 0 0 8px #9a8c98;
+    }
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: rgba(34, 34, 59, 0.95);
+      border-radius: 16px;
+      box-shadow: 0 8px 32px #000a;
+      padding: 2rem;
+    }
+    .section-title {
+      font-size: 2rem;
+      color: #9a8c98;
+      border-left: 5px solid #c9ada7;
+      padding-left: 1rem;
+      margin-top: 2rem;
+    }
+    .character-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+    .character-card {
+      background: #22223b;
+      border: 2px dashed #9a8c98;
+      border-radius: 12px;
+      padding: 1rem;
+      width: 200px;
+      text-align: center;
+      box-shadow: 0 2px 8px #0006;
+      transition: transform 0.2s;
+    }
+    .character-card:hover {
+      transform: scale(1.05) rotate(-2deg);
+      border-color: #f2e9e4;
+    }
+    .character-card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 3px solid #c9ada7;
+      margin-bottom: 0.5rem;
+      object-fit: cover;
+      background: #fff1;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem 0;
+      background: #22223b;
+      color: #c9ada7;
+      margin-top: 2rem;
+      border-top: 3px solid #9a8c98;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tim Burton Universe</h1>
+    <nav>
+      <a href="#movies">Movies</a>
+      <a href="#characters">Characters</a>
+      <a href="#fanart">Fan Art</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+  <div class="container">
+    <section id="movies">
+      <div class="section-title">Iconic Movies</div>
+      <ul>
+        <li><strong>The Nightmare Before Christmas</strong> (1993)</li>
+        <li><strong>Corpse Bride</strong> (2005)</li>
+        <li><strong>Edward Scissorhands</strong> (1990)</li>
+        <li><strong>Beetlejuice</strong> (1988)</li>
+        <li><strong>Frankenweenie</strong> (2012)</li>
+      </ul>
+    </section>
+    <section id="characters">
+      <div class="section-title">Beloved Characters</div>
+      <div class="character-list">
+        <div class="character-card">
+          <img src="https://upload.wikimedia.org/wikipedia/en/9/9a/Jack_Skellington.png" alt="Jack Skellington">
+          <div><strong>Jack Skellington</strong></div>
+          <small>The Pumpkin King</small>
+        </div>
+        <div class="character-card">
+          <img src="https://upload.wikimedia.org/wikipedia/en/5/5a/Corpse_Bride_Emily.png" alt="Emily">
+          <div><strong>Emily</strong></div>
+          <small>The Corpse Bride</small>
+        </div>
+        <div class="character-card">
+          <img src="https://upload.wikimedia.org/wikipedia/en/3/3b/Edwardscissorhandsposter.JPG" alt="Edward Scissorhands">
+          <div><strong>Edward Scissorhands</strong></div>
+          <small>Gentle Outcast</small>
+        </div>
+        <div class="character-card">
+          <img src="https://upload.wikimedia.org/wikipedia/en/7/7e/Beetlejuice_%28character%29.png" alt="Beetlejuice">
+          <div><strong>Beetlejuice</strong></div>
+          <small>Ghost with the Most</small>
+        </div>
+      </div>
+    </section>
+    <section id="fanart">
+      <div class="section-title">Fan Art Gallery</div>
+      <p>Share your spooky, whimsical creations inspired by Tim Burton’s world! (Fan art upload coming soon.)</p>
+    </section>
+    <section id="about">
+      <div class="section-title">About This Site</div>
+      <p>
+        This fan portal celebrates the magical, gothic, and quirky universe of Tim Burton. Dive into his movies, meet unforgettable characters, and join a community of fans who love the strange and unusual!
+      </p>
+    </section>
+  </div>
+  <footer>
+    &copy; 2025 Tim Burton Universe Fan Portal | Made by fans, for fans
+  </footer>
+</body>
+</html>
